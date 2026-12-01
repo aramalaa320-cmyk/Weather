@@ -1,4 +1,4 @@
-# Weather# Weather Application
+# Weather Application
 
 Lab Assignment 1 — Working with a Public REST API Using Python.
 
